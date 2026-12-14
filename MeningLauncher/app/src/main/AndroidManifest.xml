@@ -5,7 +5,7 @@
       <category android:name="android.intent.category.LAUNCHER"/>
     </intent>
   </queries>
-  <application android:label="Mening Launcher" android:icon="@drawable/icon">
+  <application android:label="Mening Launcher" android:icon="@drawable-nodpi/icon">
     <activity android:name=".MainActivity" android:exported="true"
         android:launchMode="singleTask" android:screenOrientation="portrait"
         android:theme="@android:style/Theme.Material.NoActionBar">
